@@ -2,10 +2,11 @@
 
 Here are some notes and learnings, which I refreshed/relearned.
 
-### Favicon
+### Favicon & SVGs
 
-[Convert Favicon from icon - All different sizes](https://favicon.io/favicon-converter/)
-[Convert Favicon - FrontSquirrel](https://www.fontsquirrel.com/tools/webfont-generator)
+- [Convert Favicon from icon - All different sizes](https://favicon.io/favicon-converter/)
+- [Convert Favicon - FrontSquirrel](https://www.fontsquirrel.com/tools/webfont-generator)
+- [SVG OMG](https://jakearchibald.github.io/svgomg/)
 
 ### Font
 
