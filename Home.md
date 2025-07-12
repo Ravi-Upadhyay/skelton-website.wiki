@@ -5,6 +5,7 @@ Here are some notes and learnings, which I refreshed/relearned.
 ### Favicon
 
 [Convert Favicon from icon - All different sizes](https://favicon.io/favicon-converter/)
+[Convert Favicon - FrontSquirrel](https://www.fontsquirrel.com/tools/webfont-generator)
 
 ### Font
 
