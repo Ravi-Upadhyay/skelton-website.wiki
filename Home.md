@@ -8,6 +8,9 @@ Here are some notes and learnings, which I refreshed/relearned.
 - [Convert Favicon - FrontSquirrel](https://www.fontsquirrel.com/tools/webfont-generator)
 - [SVG OMG](https://jakearchibald.github.io/svgomg/)
 
+### Native Available Emojis
+- [EmojiPedia](https://emojipedia.org/)
+
 ### Font
 
 - WOFF2, is better for performance
