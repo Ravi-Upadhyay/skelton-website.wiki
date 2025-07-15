@@ -16,11 +16,12 @@ Here are some notes and learnings, which I refreshed/relearned.
 
 - WOFF2, is better for performance
 - It is best practice to host fonts on your website.
+[Font Convertor TTF -> WOFF2](https://anyconv.com/ttf-to-woff2-converter/)
 
 ### Resorces Markdwon
 
 - [Markdown Guide - Cheetsheat](https://www.markdownguide.org/cheat-sheet/)
 
-[Font Convertor TTF -> WOFF2](https://anyconv.com/ttf-to-woff2-converter/)
+
 
 
