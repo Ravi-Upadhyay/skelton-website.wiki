@@ -9,12 +9,17 @@ Here are some notes and learnings, which I refreshed/relearned.
 - [SVG OMG](https://jakearchibald.github.io/svgomg/)
 
 ### Native Available Emojis
+
 - [EmojiPedia](https://emojipedia.org/)
 
 ### Font
 
 - WOFF2, is better for performance
 - It is best practice to host fonts on your website.
+
+### Resorces Markdwon
+
+- [Markdown Guide - Cheetsheat](https://www.markdownguide.org/cheat-sheet/)
 
 [Font Convertor TTF -> WOFF2](https://anyconv.com/ttf-to-woff2-converter/)
 
